@@ -59,7 +59,7 @@ Darle a Salir cuando se haya terminado la sala.
 ![image](https://user-images.githubusercontent.com/95915185/222216943-0b24c730-2db4-4dd5-b65a-4b68e071af7d.png)
 
 ***
-
+## Juego terminado
 Saldrá un mensaje comunicando al jugador que el juego ha terminado. Dele a "OK" y cierre el juego.
 
 ![image](https://user-images.githubusercontent.com/95915185/222217203-22045bc6-50e1-4877-8a7f-da6955ef2482.png)
