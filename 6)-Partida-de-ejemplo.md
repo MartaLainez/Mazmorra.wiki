@@ -1,5 +1,5 @@
 # Ejemplo de una partida
-## Dala Norte 
+## Sala Norte 
 Se empieza por la sala norte ya que es la única sala que puede matar al jugador y terminar la partida.
 
 ![image](https://user-images.githubusercontent.com/95915185/222214081-69ce6029-5948-4c25-87a6-e2f97b6ca5e1.png)
@@ -15,3 +15,13 @@ Defenderse hasta acabar con el monstruo de la sala
 Darle a Salir una vez se termina cada sala 
 
 ![image](https://user-images.githubusercontent.com/95915185/222215364-3e1ab439-518e-4739-b9aa-e1e8da46579b.png)
+
+## Sala Este
+Darle a Jugar hasta conseguir abrir el cofre
+
+![image](https://user-images.githubusercontent.com/95915185/222215792-16b0c6a0-fc16-486f-8534-9400229f1d99.png)
+
+Darle a Salir al conseguir abrir el cofre
+
+![image](https://user-images.githubusercontent.com/95915185/222215842-4348c14c-a9ba-464c-bbdf-78fa1bd39bb2.png)
+
