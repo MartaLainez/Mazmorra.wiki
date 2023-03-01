@@ -5,7 +5,7 @@ Programas necesarios:
 * [Anaconda - Python](https://www.anaconda.com/products/distribution)
 * [Visual Studio Code](https://code.visualstudio.com/)
 
-A continuación entra en **Anaconda prompt** y mete estos comandos por consola:
+A continuación, en **Anaconda prompt** y se introducen estos comandos por consola:
 
 1. conda create --name pyqt6 python=3.10
 2. conda activate pyqt6
@@ -15,4 +15,4 @@ A continuación entra en **Anaconda prompt** y mete estos comandos por consola:
 [![conda.png](https://i.postimg.cc/XqWMj2dX/conda.png)](https://postimg.cc/nj3STGdt)
 
 ## Hardware
-Solo necesitarás un ordenador funcional. 
+Solo se necesita un ordenador funcional. 
