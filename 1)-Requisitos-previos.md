@@ -3,16 +3,8 @@
 ## Sofware
 Programas necesarios:
 * [Anaconda - Python](https://www.anaconda.com/products/distribution)
-* [Visual Studio Code](https://code.visualstudio.com/)
-
-A continuación, en **Anaconda prompt** y se introducen estos comandos por consola:
-
-1. conda create --name pyqt6 python=3.10
-2. conda activate pyqt6
-3. pip install pyqt6
-
-***
-[![conda.png](https://i.postimg.cc/XqWMj2dX/conda.png)](https://postimg.cc/nj3STGdt)
 
 ## Hardware
-Solo se necesita un ordenador funcional. 
+Hardware utilizado para el desarrollo de la app:
+* Procesador: Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz   3.40 GHz
+* Ram: 16,0 GB
